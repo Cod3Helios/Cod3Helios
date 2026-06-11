@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi there, I'm Dylan! 👋 
+**Aspiring Full-Stack Developer**
 
-<!--
-**Cod3Helios/Cod3Helios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bringing a unique background as an IT Specialist and Pharmacy Technician to build secure, compliant, and user-friendly web applications. I love building responsive, user-friendly web applications while ensuring the underlying infrastructure and data remain secure.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Up To
+- 🔭 **Currently working on:** Refining my full-stack applications and diving deeper into web application penetration testing.
+- 🌱 **Currently learning:** Advanced backend frameworks and securing RESTful APIs.
+- 👯 **Looking to collaborate on:** Open-source security tools or collaborative full-stack projects.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+| Category | Technologies & Skills |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, Responsive Web Design |
+| **Backend & Systems** | Linux, System Administration, Infrastructure Security |
+| **Cybersecurity** | Web Application Security, Firewalls, Regulatory Compliance |
+
+---
+
+### 📫 Connect with Me
+
+- 💼 **LinkedIn:** www.linkedin.com/in/dylang-rivera/
+- 🌐 **Portfolio:** [Currently in the making]
+
+⚡ **Fun Fact:** Transitioning from healthcare pharmacy tech to cybersecurity means I know exactly how critical compliance, privacy, and data integrity truly are—whether it's HIPAA or secure code!
